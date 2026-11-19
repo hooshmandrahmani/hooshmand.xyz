@@ -13,7 +13,7 @@ badge: "Working Paper"
 
 Tires are one of the most environmentally problematic end-of-life products: non-biodegradable, difficult to dispose of safely, and highly energy-intensive to manufacture. Closed-loop supply chain (CLSC) design, which incorporates collection, remanufacturing, recycling, and disposal alongside forward production and distribution, is both an operational necessity and a sustainability imperative for tire manufacturers.
 
-This working paper, developed at Iran University of Science and Technology, formulates a **Tier Closed-Loop Supply Chain (TCLSC)** network design model that jointly optimizes economic and environmental objectives under multiple sources of uncertainty.
+This working paper, developed at Iran University of Science and Technology, formulates a **Tire Closed-Loop Supply Chain (TCLSC)** network design model that jointly optimizes economic and environmental objectives under multiple sources of uncertainty.
 
 ## Network Structure
 
