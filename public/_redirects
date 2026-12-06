@@ -1,3 +1,14 @@
 # Google Search Console needs its verification file at the exact .html URL,
 # but Cloudflare Pages redirects .html URLs to extensionless ones. Serve it in place.
 /google80d3fa7ee4b2348e.html /google80d3fa7ee4b2348e 200
+
+# Removed pages: send old links somewhere useful.
+/blog                         /           301
+/blog/*                       /           301
+/rss.xml                      /           301
+/projects/machine-learning    /projects/#machine-learning          301
+/projects/machine-learning/   /projects/#machine-learning          301
+/projects/optimization        /projects/#optimization-uncertainty  301
+/projects/optimization/       /projects/#optimization-uncertainty  301
+/projects/supply-chain        /projects/  301
+/projects/supply-chain/       /projects/  301
